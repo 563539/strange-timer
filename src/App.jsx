@@ -1,5 +1,5 @@
 function App() {
-  return <div>hello git 2.0</div>;
+  return <div>hello git 3.0</div>;
 }
 
 export default App;
